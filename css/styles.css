@@ -1,0 +1,542 @@
+
+/*
+Student Name: Diego Vargas
+File Name: styles.css
+Course: CIS 148
+Chapter 11 Exercise 01 - Personal Portfolio
+Date: 12/17/2026
+
+Chapter 11 Updates:
+1. Added responsive social media footer.
+2. Added LinkedIn logo styling.
+3. Added tablet and desktop footer layouts.
+4. Added accessible social media link focus styling.
+5. Preserved previous portfolio functionality.
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, h2, p,
+article, section, aside, figure, figcaption, div,
+table, caption, fieldset, legend, form {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Mobile Viewport: Base Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6fa;
+    color: #263248;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    background-color: #23395d;
+    color: #fff;
+    text-align: center;
+    padding: 1.5em;
+}
+
+header h1 {
+    margin-bottom: 0.75em;
+    text-shadow: 2px 2px 4px #111;
+}
+
+/* Header Figure and Caption */
+figure {
+    margin: 0 auto;
+    max-width: 240px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-top: 0.75em;
+}
+
+/* Chapter 10: Portrait Transition */
+.portfolio-portrait {
+    transition: transform 0.3s ease;
+}
+
+/* Navigation */
+nav {
+    background-color: #dce6f2;
+    text-align: center;
+    padding: 1em;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+nav p {
+    max-width: 100%;
+}
+
+nav a {
+    color: #23395d;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Chapter 10: Mobile Hamburger Button */
+.hamburger {
+    display: block;
+    margin-left: auto;
+    padding: 0.2em 0.5em;
+    background-color: #23395d;
+    color: #fff;
+    font-size: 1.8em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hamburger:hover {
+    background-color: #365a8c;
+}
+
+.hamburger:focus-visible {
+    outline: 3px solid #4779b7;
+    outline-offset: 3px;
+}
+
+/* Chapter 10: Collapsible Mobile Menu */
+#menu-links {
+    display: none;
+}
+
+#menu-links.menu-open {
+    display: block;
+    margin-top: 0.75em;
+}
+
+#menu-links a {
+    display: block;
+    padding: 0.65em;
+    border-bottom: 1px solid #a9b8cc;
+}
+
+#menu-links a:hover,
+#menu-links a:focus {
+    background-color: #23395d;
+    color: #fff;
+}
+
+.nav-divider {
+    display: none;
+}
+
+/* Main Content */
+main {
+    padding: 1.5em;
+    width: 100%;
+}
+
+main h2 {
+    margin-bottom: 0.75em;
+}
+
+main p {
+    line-height: 1.6;
+    margin-bottom: 1em;
+}
+
+article {
+    margin-bottom: 1.5em;
+}
+
+/* CSS Grid: Mobile Viewport */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5em;
+}
+
+section, aside {
+    background-color: #fff;
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px #c7cfdb;
+    min-width: 0;
+}
+
+/* Mobile-Specific Content */
+.mobile {
+    display: block;
+}
+
+.tab-desk {
+    display: none;
+}
+
+/* Chapter 8: Skills Section */
+.skills-section {
+    margin-top: 2em;
+}
+
+/* Chapter 8: Mobile Skills List */
+.mobile-skills {
+    display: block;
+}
+
+.mobile-skills ul {
+    padding-left: 1.5em;
+    line-height: 1.7;
+}
+
+.mobile-skills li {
+    margin-bottom: 0.85em;
+}
+
+/* Hide the table on mobile screens */
+.skills-table {
+    display: none;
+}
+
+/* Chapter 8: Contact Form - Mobile */
+.contact-section {
+    margin-top: 2em;
+}
+
+form {
+    width: 100%;
+}
+
+fieldset {
+    border: 1px solid #a9b8cc;
+    border-radius: 6px;
+    padding: 1em;
+    margin-bottom: 1em;
+    min-width: 0;
+}
+
+legend {
+    font-weight: bold;
+    color: #23395d;
+    padding: 0 0.5em;
+}
+
+label {
+    display: block;
+    margin-top: 1em;
+    margin-bottom: 0.35em;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 0.75em;
+    border: 1px solid #8799b2;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #263248;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #4779b7;
+    outline-offset: 2px;
+}
+
+/* Chapter 8: Submit Button */
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 0.85em 1.5em;
+    background-color: #23395d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+    background-color: #365a8c;
+}
+
+/* Chapter 11: Responsive Footer - Mobile */
+footer {
+    background-color: #23395d;
+    color: #fff;
+    text-align: center;
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.copyright {
+    line-height: 1.6;
+    font-size: 0.9em;
+}
+
+/* Chapter 11: Social Media Icon */
+.social {
+    text-align: center;
+}
+
+.social a {
+    display: inline-block;
+    padding: 8px;
+    background-color: #fff;
+    border-radius: 6px;
+}
+
+.social img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.social a:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+/* Tablet Viewport */
+@media screen and (min-width: 620px) {
+
+    /* Chapter 10: Restore Horizontal Navigation */
+    .hamburger {
+        display: none;
+    }
+
+    #menu-links,
+    #menu-links.menu-open {
+        display: block;
+        margin-top: 0;
+    }
+
+    #menu-links a {
+        display: inline-block;
+        padding: 0.2em;
+        border-bottom: none;
+    }
+
+    .nav-divider {
+        display: inline;
+    }
+
+    main {
+        padding: 2em 5%;
+    }
+
+    main h2 {
+        font-size: 1.8em;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tab-desk {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+
+    /* Chapter 8: Display Table on Tablet */
+    .mobile-skills {
+        display: none;
+    }
+
+    .skills-table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1em;
+    }
+
+    caption {
+        padding: 0.75em;
+        font-weight: bold;
+        font-size: 1.1em;
+    }
+
+    th, td {
+        border: 1px solid #9caec6;
+        padding: 0.8em;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    thead {
+        background-color: #23395d;
+        color: #fff;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #eaf0f8;
+    }
+
+    /* Chapter 8: Tablet Form Styling */
+    .contact-section form {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    fieldset {
+        padding: 1.5em;
+    }
+
+    .submit-btn {
+        width: 45%;
+        margin: 1em auto;
+    }
+
+    /* Chapter 11: Tablet Footer */
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1.5em 5%;
+    }
+
+    .copyright {
+        text-align: left;
+    }
+
+    .social {
+        text-align: right;
+    }
+
+    .social img {
+        width: 44px;
+        height: 44px;
+    }
+
+}
+
+/* Desktop Viewport */
+@media screen and (min-width: 1000px) {
+
+    main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 3em;
+    }
+
+    nav {
+        font-size: 1.1em;
+    }
+
+    nav a:hover {
+        color: #fff;
+        background-color: #23395d;
+    }
+
+    /* Chapter 10: CSS Transform Effect */
+    .portfolio-portrait:hover {
+        transform: scale(1.08);
+    }
+
+    /* Chapter 8: Desktop Table Styling */
+    th, td {
+        padding: 1em;
+    }
+
+    tbody tr:hover {
+        background-color: #dce6f2;
+    }
+
+    /* Chapter 8: Desktop Form Styling */
+    .contact-section form {
+        max-width: 750px;
+    }
+
+    fieldset {
+        padding: 2em;
+    }
+
+    .submit-btn {
+        width: 35%;
+    }
+
+    /* Chapter 11: Desktop Footer */
+    footer {
+        padding: 1.5em 8%;
+    }
+
+    .social img {
+        width: 48px;
+        height: 48px;
+    }
+
+}
+
+/* Chapter 9: Professional Audio Introduction */
+audio {
+    display: block;
+    max-width: 100%;
+    margin: 15px 0;
+}
+
+/* Chapter 9: Accessible Audio Transcript */
+details {
+    margin: 20px 0 30px;
+}
+
+summary {
+    display: list-item;
+    padding: 12px 16px;
+    background-color: #dce5ef;
+    color: #233656;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    padding: 0 15px;
+}
+
+/* Accessibility: Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+
+    .portfolio-portrait {
+        transition: none;
+    }
+
+    .portfolio-portrait:hover {
+        transform: none;
+    }
+
+}
